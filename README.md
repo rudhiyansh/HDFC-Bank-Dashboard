@@ -14,12 +14,7 @@
 
 > 💡 **Note:** Watch the walkthrough explaining the multi-fact Banking Star Schema, Power Query data profiling, wireframe layout guides, AI-generated canvas backgrounds, DAX financial KPIs, conditional formatting, and 3-page dashboard insights.
 
-* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE/view?usp=sharing)**  
-  *(Replace `YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE` with your uploaded Google Drive shareable link — set sharing permission to **Anyone with the link → Viewer**)*
-* 📁 **Local Presentation Video:** [`Bank_Dashboard_Presentation.mp4`](Bank_Dashboard_Presentation.mp4) *(Edited & studio-mastered presentation in this repository — `8.1 MB`)*
-* **Format & Quality:** MP4 (`1920×1016` clean borderless workspace · `60 FPS` · `H.264` + `AAC 48 kHz`)
-* **Duration:** **1 Minute 58 Seconds (`118.05s`)** *(Tightly edited across 23 speech segments — zero dead air, zero taskbar, no off-topic screens)*
-* **Audio & Voice Clarity:** Studio-mastered voice narration normalized to **-14.2 LUFS** (`EBU R128`, `LRA 2.2 LU`) with background noise gating and vocal clarity EQ.
+* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/18tYXkAgEhZOW6OVmCXcP_RREMXfuQyoH/view?usp=sharing)**  
 * **Topic Coverage:**
   * Power Query ETL connection & strict column type validation across 7 banking CSV datasets
   * Wireframe layout guides (`Page_Guides\`) & custom AI canvas backgrounds (`Backgrounds\`)
